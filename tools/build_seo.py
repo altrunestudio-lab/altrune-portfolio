@@ -117,6 +117,7 @@ def studio():
             "@type": "OpeningHoursSpecification", "opens": "10:00", "closes": "18:00",
             "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]},
         "sameAs": C["same_as"],
+        "areaServed": "Worldwide",
         "knowsAbout": ["3D visualization", "Architectural visualization", "Architectural rendering",
                        "Interior rendering", "3D architectural walkthrough", "Architectural animation",
                        "360 virtual tour", "Product rendering"],

@@ -2,9 +2,9 @@
   "site": "https://www.altrune.com",
   "name": "Altrune",
   "email": "altrunestudio@gmail.com",
-  "title": "Altrune | 3D Architectural Visualization Studio, Delhi NCR",
-  "description": "Architect-led 3D visualization studio in Delhi NCR, India. Photorealistic architectural renders, interiors, 3D walkthroughs and 360 virtual tours.",
-  "h1": "3D architectural visualization studio in Delhi NCR",
+  "title": "Altrune | 3D Architectural Visualization Studio",
+  "description": "Architect-led 3D visualization studio for projects worldwide. Photorealistic architectural renders, interiors, 3D walkthroughs and 360 virtual tours.",
+  "h1": "3D architectural visualization studio for projects worldwide",
   "about": "Altrune is a 3D visualization studio crafting architectural imagery, product renders and spatial studies. We work with architects, developers and designers to turn drawings into light, texture and atmosphere.",
   "address": {
     "streetAddress": "Gaur City Mall, Greater Noida W Rd, Gaur City 1, Sector 4",
@@ -32,8 +32,8 @@
     {
       "slug": "architectural-visualization",
       "name": "Architectural visualization",
-      "title": "Architectural Visualization & 3D Rendering, India | Altrune",
-      "description": "Photorealistic 3D exterior rendering for architects and developers: villas, hospitality, commercial and mixed-use projects. Architect-led studio in Delhi NCR.",
+      "title": "Architectural Visualization & 3D Rendering | Altrune",
+      "description": "Photorealistic 3D exterior rendering for architects and developers worldwide: villas, hospitality, commercial and mixed-use projects. Architect-led studio.",
       "summary": "Photorealistic exterior, aerial and street-level 3D renders of buildings that have not been built yet.",
       "body": [
         "Architectural visualization, also called architectural rendering or archviz, turns drawings and 3D models into realistic images of an unbuilt design. Architects use the images to test and present ideas. Developers use them for approvals, marketing and sales before construction.",
@@ -62,8 +62,8 @@
     {
       "slug": "interior-rendering",
       "name": "Interior rendering",
-      "title": "3D Interior Rendering & Visualization, India | Altrune",
-      "description": "Photorealistic 3D interior renders of homes, restaurants, retail and wellness spaces, with accurate light and materials. By Altrune, Delhi NCR, India.",
+      "title": "3D Interior Rendering & Visualization | Altrune",
+      "description": "Photorealistic 3D interior renders of homes, restaurants, retail and wellness spaces, with accurate light and materials. Available for projects worldwide.",
       "summary": "Photorealistic 3D interior renders that settle light, materials and furniture before anything is built.",
       "body": [
         "3D interior rendering shows how a room will look and feel before it is built or fitted out: where daylight falls, how materials sit together and how furniture fills the space.",
@@ -92,8 +92,8 @@
     {
       "slug": "architectural-walkthrough",
       "name": "Architectural walkthroughs",
-      "title": "3D Architectural Walkthrough Studio, India | Altrune",
-      "description": "3D architectural walkthroughs and animation for architects and developers: films that move through a building before it is built. Altrune, Delhi NCR, India.",
+      "title": "3D Architectural Walkthrough & Animation | Altrune",
+      "description": "3D architectural walkthroughs and animation for architects and developers worldwide: films that move through a building before it is built.",
       "summary": "Animated 3D films that move through a building and tell its story before it is built.",
       "body": [
         "A 3D architectural walkthrough is an animated film that moves a viewer through a building before it is built. Still renders show chosen moments. A walkthrough shows how those moments connect: arrival, threshold, room and view.",
@@ -120,7 +120,7 @@
       "slug": "360-virtual-tours",
       "name": "360 virtual tours",
       "title": "360 Virtual Tours for Real Estate & Architecture | Altrune",
-      "description": "Interactive 360 virtual tours of unbuilt buildings for real estate and architecture. Explore Altrune's Westfield tour in your browser. Delhi NCR, India.",
+      "description": "Interactive 360 virtual tours of unbuilt buildings for real estate and architecture worldwide. Explore Altrune's Westfield tour in your browser.",
       "summary": "Interactive 360 tours of unbuilt buildings that open in a web browser.",
       "body": [
         "A 360 virtual tour links rendered panoramas together, so a viewer can look in every direction and move from one point to the next. It opens in a web browser.",
@@ -157,15 +157,19 @@
   "faqs": [
     [
       "What does Altrune do?",
-      "Altrune is an architect-led 3D visualization studio in Delhi NCR, India. We create photorealistic architectural renders, interior renders, 3D walkthroughs, 360 virtual tours, product renders and spatial studies."
+      "Altrune is an architect-led 3D visualization studio. We create photorealistic architectural renders, interior renders, 3D walkthroughs, 360 virtual tours, product renders and spatial studies."
     ],
     [
       "Who does Altrune work with?",
       "We work with architects, interior designers, real estate developers and product designers. Projects in our portfolio credit STA+D, Studio Lotus, Matra Architects, Gemba Design Studio and Archit Group."
     ],
     [
+      "Does Altrune take international projects?",
+      "Yes. Altrune is available for projects worldwide. Drawings, 3D models, feedback and finished work can all be shared online, so a project can be in any country."
+    ],
+    [
       "Where is Altrune based?",
-      "Our studio is at Gaur City Mall, Greater Noida West, Uttar Pradesh, India, in the Delhi NCR region. We are open Monday to Friday, 10 am to 6 pm, by appointment."
+      "Our studio is in Greater Noida, India, and we are available for projects worldwide. Studio visits are by appointment, Monday to Friday, 10 am to 6 pm India time (UTC+5:30)."
     ],
     [
       "What is architectural visualization?",

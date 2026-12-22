@@ -1,6 +1,6 @@
 # Altrune
 
-> Architect-led 3D visualization studio in Delhi NCR, India. Photorealistic architectural renders, interiors, 3D walkthroughs and 360 virtual tours.
+> Architect-led 3D visualization studio for projects worldwide. Photorealistic architectural renders, interiors, 3D walkthroughs and 360 virtual tours.
 
 Altrune is a 3D visualization studio crafting architectural imagery, product renders and spatial studies. We work with architects, developers and designers to turn drawings into light, texture and atmosphere.
 
@@ -26,15 +26,19 @@ Altrune is a 3D visualization studio crafting architectural imagery, product ren
 
 ### What does Altrune do?
 
-Altrune is an architect-led 3D visualization studio in Delhi NCR, India. We create photorealistic architectural renders, interior renders, 3D walkthroughs, 360 virtual tours, product renders and spatial studies.
+Altrune is an architect-led 3D visualization studio. We create photorealistic architectural renders, interior renders, 3D walkthroughs, 360 virtual tours, product renders and spatial studies.
 
 ### Who does Altrune work with?
 
 We work with architects, interior designers, real estate developers and product designers. Projects in our portfolio credit STA+D, Studio Lotus, Matra Architects, Gemba Design Studio and Archit Group.
 
+### Does Altrune take international projects?
+
+Yes. Altrune is available for projects worldwide. Drawings, 3D models, feedback and finished work can all be shared online, so a project can be in any country.
+
 ### Where is Altrune based?
 
-Our studio is at Gaur City Mall, Greater Noida West, Uttar Pradesh, India, in the Delhi NCR region. We are open Monday to Friday, 10 am to 6 pm, by appointment.
+Our studio is in Greater Noida, India, and we are available for projects worldwide. Studio visits are by appointment, Monday to Friday, 10 am to 6 pm India time (UTC+5:30).
 
 ### What is architectural visualization?
 
