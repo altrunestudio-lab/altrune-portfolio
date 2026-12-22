@@ -1,0 +1,191 @@
+{
+  "site": "https://www.altrune.com",
+  "name": "Altrune",
+  "email": "altrunestudio@gmail.com",
+  "title": "Altrune | 3D Architectural Visualization Studio, Delhi NCR",
+  "description": "Architect-led 3D visualization studio in Delhi NCR, India. Photorealistic architectural renders, interiors, 3D walkthroughs and 360 virtual tours.",
+  "h1": "3D architectural visualization studio in Delhi NCR",
+  "about": "Altrune is a 3D visualization studio crafting architectural imagery, product renders and spatial studies. We work with architects, developers and designers to turn drawings into light, texture and atmosphere.",
+  "address": {
+    "streetAddress": "Gaur City Mall, Greater Noida W Rd, Gaur City 1, Sector 4",
+    "addressLocality": "Greater Noida",
+    "addressRegion": "Uttar Pradesh",
+    "postalCode": "201318",
+    "addressCountry": "IN"
+  },
+  "same_as": [
+    "https://www.instagram.com/altrune_/",
+    "https://kulean.artstation.com/",
+    "https://www.youtube.com/@Altrune"
+  ],
+  "client_aliases": {
+    "Matra Arcitects": "Matra Architects"
+  },
+  "video": {
+    "id": "6XqbIa2q7T8",
+    "name": "TAJ - KUTIR | Altrune",
+    "description": "Architectural visualization film by Altrune.",
+    "uploadDate": "2026-11-02T05:15:31-08:00",
+    "duration": "PT1M39S"
+  },
+  "services": [
+    {
+      "slug": "architectural-visualization",
+      "name": "Architectural visualization",
+      "title": "Architectural Visualization & 3D Rendering, India | Altrune",
+      "description": "Photorealistic 3D exterior rendering for architects and developers: villas, hospitality, commercial and mixed-use projects. Architect-led studio in Delhi NCR.",
+      "summary": "Photorealistic exterior, aerial and street-level 3D renders of buildings that have not been built yet.",
+      "body": [
+        "Architectural visualization, also called architectural rendering or archviz, turns drawings and 3D models into realistic images of an unbuilt design. Architects use the images to test and present ideas. Developers use them for approvals, marketing and sales before construction.",
+        "Altrune is run by architects. We read a project through its plans, sections and materials before we compose a view, so the image explains the design as well as the mood.",
+        "Our exterior work includes villas in the hills of Kasauli, a hospitality project in Darjeeling, a private house in New Delhi, and a mixed-use tower with a retail court. A set can combine aerial views, eye-level views and close studies of facade, material and landscape."
+      ],
+      "projects": [
+        "Kasauli Trident",
+        "Karyan NINE",
+        "Himya Kutir",
+        "House of Framed Views",
+        "Jindal",
+        "Tangmarg"
+      ],
+      "faqs": [
+        [
+          "What is architectural visualization used for?",
+          "It is used for design decisions, client presentations, approvals, competitions, and real estate marketing and sales, all before a building exists."
+        ],
+        [
+          "What building types has Altrune visualized?",
+          "Our portfolio includes private houses, hillside villas, hospitality, commercial and mixed-use buildings, retail spaces and a fitness studio."
+        ]
+      ]
+    },
+    {
+      "slug": "interior-rendering",
+      "name": "Interior rendering",
+      "title": "3D Interior Rendering & Visualization, India | Altrune",
+      "description": "Photorealistic 3D interior renders of homes, restaurants, retail and wellness spaces, with accurate light and materials. By Altrune, Delhi NCR, India.",
+      "summary": "Photorealistic 3D interior renders that settle light, materials and furniture before anything is built.",
+      "body": [
+        "3D interior rendering shows how a room will look and feel before it is built or fitted out: where daylight falls, how materials sit together and how furniture fills the space.",
+        "Altrune creates interior visualization for architects, interior designers and developers. Our portfolio includes living rooms, a restaurant and lounge, an indoor pool, a shopping court, a bedroom, a fitness studio and a raw concrete interior.",
+        "Seeing a space in this detail helps a design team and its client agree on finishes, lighting and layout while changes are still easy to make."
+      ],
+      "projects": [
+        "Himya Kutir",
+        "B56",
+        "House of Framed Views",
+        "Fitness Studio",
+        "NFC",
+        "Karyan NINE"
+      ],
+      "faqs": [
+        [
+          "What does an interior render show?",
+          "It shows the finished room: layout, furniture, materials, daylight and artificial lighting, seen from a chosen viewpoint."
+        ],
+        [
+          "Which interiors has Altrune visualized?",
+          "Our work covers residential living spaces, bedrooms, restaurants, lounges, pools, retail areas and a fitness studio."
+        ]
+      ]
+    },
+    {
+      "slug": "architectural-walkthrough",
+      "name": "Architectural walkthroughs",
+      "title": "3D Architectural Walkthrough Studio, India | Altrune",
+      "description": "3D architectural walkthroughs and animation for architects and developers: films that move through a building before it is built. Altrune, Delhi NCR, India.",
+      "summary": "Animated 3D films that move through a building and tell its story before it is built.",
+      "body": [
+        "A 3D architectural walkthrough is an animated film that moves a viewer through a building before it is built. Still renders show chosen moments. A walkthrough shows how those moments connect: arrival, threshold, room and view.",
+        "Altrune combines storytelling and technology in its films. 3D walkthroughs suit real estate launches, client presentations and design reviews, where people need to understand a sequence of spaces.",
+        "Where a viewer should be free to look around on their own, an interactive 360 virtual tour may be the better choice."
+      ],
+      "projects": [
+        "Himya Kutir",
+        "Kasauli Trident",
+        "Karyan NINE"
+      ],
+      "faqs": [
+        [
+          "What is the difference between a 3D walkthrough and a 360 virtual tour?",
+          "A walkthrough is a film with a set camera path. A 360 virtual tour is interactive, so the viewer chooses where to look and where to go next."
+        ],
+        [
+          "When is a walkthrough better than still renders?",
+          "Choose a walkthrough when the sequence of spaces matters, such as an arrival, a large site or a project launch. Still renders work well for single, detailed views."
+        ]
+      ]
+    },
+    {
+      "slug": "360-virtual-tours",
+      "name": "360 virtual tours",
+      "title": "360 Virtual Tours for Real Estate & Architecture | Altrune",
+      "description": "Interactive 360 virtual tours of unbuilt buildings for real estate and architecture. Explore Altrune's Westfield tour in your browser. Delhi NCR, India.",
+      "summary": "Interactive 360 tours of unbuilt buildings that open in a web browser.",
+      "body": [
+        "A 360 virtual tour links rendered panoramas together, so a viewer can look in every direction and move from one point to the next. It opens in a web browser.",
+        "Virtual tours are useful for real estate sales, remote presentations and design approvals, because each person can explore the project at their own pace.",
+        "Altrune's Westfield tour, made for Archit Group, is available to explore online."
+      ],
+      "projects": [
+        "Westfield"
+      ],
+      "faqs": [
+        [
+          "Can a 360 virtual tour be made before a building is built?",
+          "Yes. The panoramas are rendered from a 3D model, so the building does not need to exist."
+        ],
+        [
+          "Is there an example tour?",
+          "Yes. Altrune's Westfield 360 virtual tour opens in your browser from the Westfield project page."
+        ]
+      ]
+    }
+  ],
+  "projects": {
+    "Himya Kutir": "3D visualization of a hospitality project on a forested hillside in Darjeeling. Aerial views set the building against mist and distant peaks. Interior and terrace renders show a lounge and bar under an arched glass roof, a restaurant with a patterned floor, a glazed indoor pool and open-air dining. Other views follow the arrival road, a planted pergola and the garden court.",
+    "House of Framed Views": "3D exterior and interior renders of a private house in New Delhi. Deep horizontal roofs, balconies and full-height glazing are seen from the tree-lined street. Inside, an open living space with a bar looks onto a pool, a dark textured water wall and dense planting.",
+    "Kasauli Trident": "3D exterior renders of hillside villas in Kasauli, Himachal Pradesh. Aerial views show the wider forested valley in morning light. Eye-level views show pitched roofs, timber, stone and tall glazing among pines and flowering planting, along with a long, low building with a folded roof.",
+    "Karyan NINE": "3D renders of a mixed-use tower with a retail podium on NH-9. Exterior views show a sculpted facade of vertical fins and a sweeping entrance canopy on angled columns. Further views cover a multi-level shopping court under a slatted canopy, a planted dining terrace and a bedroom interior.",
+    "B56": "3D exterior and living room renders of a contemporary private house. The exterior combines pale stone, tall windows and planted roof edges. The double-height living room brings together a curved staircase, ring pendant lights and a warm palette of stone and wood.",
+    "Jindal": "3D exterior renders of a long, angular concrete building on a grassy slope. Three views show its cantilevered form, deep openings and textured concrete among flowering trees in soft daylight.",
+    "NFC": "3D interior renders of a raw concrete space. The views study a coffered ceiling, two sculptural staircases, dark metal shelving and daylight from a narrow gravel courtyard. The restrained palette keeps the focus on form and shadow.",
+    "Tangmarg": "Exterior render of a multi-storey building with an exposed timber frame and a broad pitched roof, set among tall conifers.",
+    "Fitness Studio": "Interior render of a fitness studio with curved walls, recessed ceiling lighting and a pale timber palette.",
+    "Westfield": "3D exterior render and interactive 360 virtual tour of a commercial building. The dusk view shows lit shopfronts, stacked terraces and street life reflected in wet paving."
+  },
+  "faqs": [
+    [
+      "What does Altrune do?",
+      "Altrune is an architect-led 3D visualization studio in Delhi NCR, India. We create photorealistic architectural renders, interior renders, 3D walkthroughs, 360 virtual tours, product renders and spatial studies."
+    ],
+    [
+      "Who does Altrune work with?",
+      "We work with architects, interior designers, real estate developers and product designers. Projects in our portfolio credit STA+D, Studio Lotus, Matra Architects, Gemba Design Studio and Archit Group."
+    ],
+    [
+      "Where is Altrune based?",
+      "Our studio is at Gaur City Mall, Greater Noida West, Uttar Pradesh, India, in the Delhi NCR region. We are open Monday to Friday, 10 am to 6 pm, by appointment."
+    ],
+    [
+      "What is architectural visualization?",
+      "Architectural visualization is the making of realistic images, films and interactive tours of a building from its drawings or 3D model, usually before it is built. It is also called architectural rendering or archviz."
+    ],
+    [
+      "What is the difference between a render, a walkthrough and a 360 tour?",
+      "A render is a single still image. A walkthrough is an animated film that follows a set path through the building. A 360 tour is interactive, so the viewer chooses where to look and where to go next."
+    ],
+    [
+      "What should I look for in an architectural visualization studio?",
+      "Look for finished work on buildings like yours, an understanding of drawings and materials, and the formats you need: stills, film or interactive tours. Altrune is run by architects and works in all three."
+    ],
+    [
+      "When should 3D visualization start?",
+      "It can start as soon as there are drawings that describe the design. Early images help test ideas, and later images support client approval, marketing and sales."
+    ],
+    [
+      "How do I start a project with Altrune?",
+      "Email altrunestudio@gmail.com with your drawings or 3D model, any references, and the kind of images or film you need."
+    ]
+  ]
+}

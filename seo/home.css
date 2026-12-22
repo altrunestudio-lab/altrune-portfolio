@@ -1,0 +1,17 @@
+/* Home page sections added by tools/build_seo.py */
+.page-heading { font: 400 clamp(22px, 2.8vw, 34px)/1.25 'DM Sans', Helvetica, sans-serif; text-align: center; margin-bottom: 18px; }
+.info-section { margin: 0 var(--page-margin, 40px); padding: 44px 0; border-top: 1px solid var(--line); font-family: 'DM Sans', Helvetica, sans-serif; }
+.info-section h2 { font-weight: 400; font-size: clamp(22px, 2.8vw, 34px); margin-bottom: 26px; }
+.info-section h3 { font-weight: 400; font-size: 19px; margin-bottom: 6px; }
+.info-section p { font-weight: 300; font-size: 16px; line-height: 1.65; color: #4a4a46; max-width: 68ch; }
+.info-section a:hover h3, .info-projects a:hover { color: var(--accent); }
+.info-section :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.info-services { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 32px; }
+.info-projects { list-style: none; }
+.info-projects li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.info-projects span { color: #6b6b66; font-size: 15px; font-weight: 300; }
+.info-section details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+.info-section summary { font-size: 18px; cursor: inherit; }
+.info-section details p { padding-top: 10px; }
+#cols > figure img { width: 100%; height: auto; }
+@media (max-width: 860px) { .info-section { margin: 0 20px; } }

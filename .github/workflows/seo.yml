@@ -1,0 +1,36 @@
+name: Build SEO pages
+
+# Runs after the media workflow so the manifest is current. Kept in its own
+# file because the portfolio exporter overwrites portfolio-media.yml.
+on:
+  workflow_run:
+    workflows: ["Build portfolio media previews"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: seo-pages
+
+jobs:
+  seo:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - run: python tools/build_seo.py
+      - name: Commit generated files
+        run: |
+          git config user.name "portfolio-media-bot"
+          git config user.email "actions@github.com"
+          git add index.html projects services sitemap.xml robots.txt llms.txt tours/tours.json tours/*/index.htm*
+          git diff --cached --quiet || git commit -m "Update SEO pages"
+          git push
